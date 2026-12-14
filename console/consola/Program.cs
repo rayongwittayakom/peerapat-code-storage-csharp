@@ -1,4 +1,18 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
-Console.WriteLine("gay");
-Console.WriteLine("welcome to C# aka gaysharp");
+﻿using System;
+namespace printer
+{
+    class Program
+    {
+        static void Hello()
+        {
+            Console.WriteLine("Hello, World!");
+        }
+        static void Main()
+        {
+            const byte nil = 0;
+            Console.WriteLine(nil);
+            Console.WriteLine("Welcome to C# aka \"Microsoft (c) Java\"");
+            Hello();
+        }
+    }
+}
