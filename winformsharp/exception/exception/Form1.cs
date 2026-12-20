@@ -14,7 +14,6 @@ namespace exception
 {
     public partial class Form1 : Form
     {
-        int counter = 0;
         public Form1()
         {
             InitializeComponent();
@@ -39,9 +38,28 @@ namespace exception
             indexersfeav();
         }
 
+        private string Score()
+        {
+            string score1 = "25";
+            string score2 = "30";
+            string score3 = "35";
+
+            if (int.TryParse(score1, out int value1) &&
+                int.TryParse(score2, out int value2) &&
+                int.TryParse(score3, out int value3))
+            {
+                int sum = value1 + value2 + value3;
+                double average = sum / 3.0;
+                return average.ToString();
+            }
+
+            return "Invalid score";
+        }
+
         private void Form1_Load(object sender, EventArgs e)
         {
             MessageBox.Show("ยินดีต้อนรับ");
+            MessageBox.Show(Score());
         }
     }
 }

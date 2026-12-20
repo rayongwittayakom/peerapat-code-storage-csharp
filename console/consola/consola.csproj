@@ -8,11 +8,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="math.cs" />
     <Compile Remove="Program.cs" />
     <Compile Remove="write.cs" />
   </ItemGroup>
 
   <ItemGroup>
+    <None Include="math.cs" />
     <None Include="Program.cs" />
     <None Include="write.cs" />
   </ItemGroup>
