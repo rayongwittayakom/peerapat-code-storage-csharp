@@ -10,14 +10,20 @@
   <ItemGroup>
     <Compile Remove="Automatic.cs" />
     <Compile Remove="math.cs" />
+    <Compile Remove="pi.cs" />
     <Compile Remove="Program.cs" />
+    <Compile Remove="square.cs" />
+    <Compile Remove="tax.cs" />
     <Compile Remove="write.cs" />
   </ItemGroup>
 
   <ItemGroup>
     <None Include="Automatic.cs" />
     <None Include="math.cs" />
+    <None Include="pi.cs" />
     <None Include="Program.cs" />
+    <None Include="square.cs" />
+    <None Include="tax.cs" />
     <None Include="write.cs" />
   </ItemGroup>
 
